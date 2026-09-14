@@ -1,0 +1,12 @@
+# Node dependencies
+node_modules/
+npm-debug.log
+
+# Environment variables (Secrets)
+.env
+.env.local
+
+# Build artifacts
+dist/
+build/
+.DS_Store
